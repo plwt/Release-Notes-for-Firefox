@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Release Notes for Firefox",
+  "version": "0.1",
+  "description": "Opens a webpage when Firefox updates with the release notes.",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "release-notes-for-firefox@example.com",
+      "data_collection_permissions": {
+	      "required": ["none"]
+      }    
+  }
+}
+}
