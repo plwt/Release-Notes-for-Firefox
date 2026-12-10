@@ -14,7 +14,7 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "02437e30-f131-44dc-a6bb-4224b28dda84",
+      "id": "release-notes-for-firefox@example.com",
       "data_collection_permissions": {
 	      "required": ["none"]
       }    
