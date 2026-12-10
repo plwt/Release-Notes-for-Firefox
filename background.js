@@ -10,7 +10,7 @@ async function getFirefoxVersion() {
 // Open the release notes web page
 async function openUpdatePage() {
   const version = await getFirefoxVersion();
-  const url = `https://www.firefox.com/en-GB/whatsnew/${version}.0/`;
+  const url = `https://www.firefox.com/en-US/firefox/${version}.0/releasenotes/`;
   browser.tabs.create({ url });
 }
 
